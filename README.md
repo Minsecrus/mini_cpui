@@ -27,14 +27,6 @@
 6. [src/raster.rs](src/raster.rs) → [src/geom.rs](src/geom.rs) / [src/font8x8.rs](src/font8x8.rs)：看无状态光栅器如何锁死 `clip` 细裁剪画像素（第 3b 步）。
 7. [src/presenter.rs](src/presenter.rs)：看离屏缓冲如何与调试框分离，并通过 `SDL_UpdateWindowSurfaceRects` 局部提交给操作系统（第 4 步）。
 
-## 交互说明
-
-- **F1 / `Show Dirty Rects`**：开关脏区红色高亮框（默认开启，可直观看到每次交互仅重绘极小区域）。
-- **F2 / `Force Full Redraw`**：切换「脏区局部重绘 (`DIRTY`)」与「全屏重绘 (`FULL`)」，对比窗口标题栏中的重绘面积占比与耗时。
-- **右侧 6×8 网格**：鼠标快速划过或点击方格，观察粗剔除与 <5% 局部重绘。
-- **`Box Position` 滑块**：拖动滑块移动绿色方块，观察 `old_rect + new_rect` 双脏区消除残影。
-- **左侧滚动列表**：在列表区滚轮滚动，观察容器 `clip_stack` 与脏区矩形的双重裁剪交集。
-
 ## 编译与运行
 
 ```bash
