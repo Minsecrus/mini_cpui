@@ -1,0 +1,9 @@
+[package]
+name = "mini_cpui"
+version = "0.1.0"
+edition = "2024"
+license = "MIT"
+repository = "https://github.com/Minsecrus/mini_cpui"
+
+[dependencies]
+sdl2 = { version = "0.39", features = ["bundled", "static-link"] }

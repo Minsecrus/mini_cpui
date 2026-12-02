@@ -1,0 +1,15 @@
+# Cargo build artifacts (keep Cargo.lock for binary crate reproducibility)
+/target/
+**/*.rs.bk
+*.pdb
+
+# IDEs & editors
+.idea/
+.vscode/
+*.swp
+*.swo
+
+# OS metadata
+.DS_Store
+Thumbs.db
+desktop.ini
